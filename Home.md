@@ -18,3 +18,9 @@
 
 ## Runs on
 - Any platform FLTK should be installed and run.
+
+## Why not JAVA ?
+- I am not JAVA programmer but wanted to use coolbong's JAVA code
+
+## Do you know coolbong?
+- Yes, I know as well.
